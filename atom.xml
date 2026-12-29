@@ -2,12 +2,12 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>CodeVerse | 技术宇宙</title>
   
-  <subtitle>探索技术的无限可能</subtitle>
-  <link href="https://voidvec.github.io/atom.xml" rel="self"/>
+  <subtitle>现代 C++20 高性能后端、AI Agent 工程化与一人技术出版</subtitle>
+  <link href="https://blog.c0ding.cc/atom.xml" rel="self"/>
   
-  <link href="https://voidvec.github.io/"/>
+  <link href="https://blog.c0ding.cc/"/>
   <updated>2026-12-02T01:56:00.000Z</updated>
-  <id>https://voidvec.github.io/</id>
+  <id>https://blog.c0ding.cc/</id>
   
   <author>
     <name>luca</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>检测钩子与质量门禁</title>
-    <link href="https://voidvec.github.io/posts/819d9f83/"/>
-    <id>https://voidvec.github.io/posts/819d9f83/</id>
+    <link href="https://blog.c0ding.cc/posts/819d9f83/"/>
+    <id>https://blog.c0ding.cc/posts/819d9f83/</id>
     <published>2026-12-02T01:56:00.000Z</published>
     <updated>2026-12-02T01:56:00.000Z</updated>
     
@@ -30,21 +30,21 @@
     
     
     
-    <category term="AI辅助开发" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
+    <category term="AI辅助开发" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
     
-    <category term="智能体应用" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
+    <category term="智能体应用" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
     
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="claude" scheme="https://voidvec.github.io/tags/claude/"/>
+    <category term="claude" scheme="https://blog.c0ding.cc/tags/claude/"/>
     
   </entry>
   
   <entry>
     <title>22 个代码生成技能速查</title>
-    <link href="https://voidvec.github.io/posts/ebd36206/"/>
-    <id>https://voidvec.github.io/posts/ebd36206/</id>
+    <link href="https://blog.c0ding.cc/posts/ebd36206/"/>
+    <id>https://blog.c0ding.cc/posts/ebd36206/</id>
     <published>2026-12-02T01:55:00.000Z</published>
     <updated>2026-12-02T01:55:00.000Z</updated>
     
@@ -55,27 +55,27 @@
     
     
     
-    <category term="AI辅助开发" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
+    <category term="AI辅助开发" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
     
-    <category term="智能体应用" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
+    <category term="智能体应用" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="ai" scheme="https://voidvec.github.io/tags/ai/"/>
+    <category term="ai" scheme="https://blog.c0ding.cc/tags/ai/"/>
     
-    <category term="claude" scheme="https://voidvec.github.io/tags/claude/"/>
+    <category term="claude" scheme="https://blog.c0ding.cc/tags/claude/"/>
     
-    <category term="skill" scheme="https://voidvec.github.io/tags/skill/"/>
+    <category term="skill" scheme="https://blog.c0ding.cc/tags/skill/"/>
     
   </entry>
   
   <entry>
     <title>插件定位：为什么 Drogon 项目需要一个 AI 编程插件</title>
-    <link href="https://voidvec.github.io/posts/f2bc884c/"/>
-    <id>https://voidvec.github.io/posts/f2bc884c/</id>
+    <link href="https://blog.c0ding.cc/posts/f2bc884c/"/>
+    <id>https://blog.c0ding.cc/posts/f2bc884c/</id>
     <published>2026-12-02T01:54:00.000Z</published>
     <updated>2026-12-02T01:54:00.000Z</updated>
     
@@ -86,27 +86,27 @@
     
     
     
-    <category term="AI辅助开发" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
+    <category term="AI辅助开发" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
     
-    <category term="智能体应用" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
+    <category term="智能体应用" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="ai" scheme="https://voidvec.github.io/tags/ai/"/>
+    <category term="ai" scheme="https://blog.c0ding.cc/tags/ai/"/>
     
-    <category term="claude" scheme="https://voidvec.github.io/tags/claude/"/>
+    <category term="claude" scheme="https://blog.c0ding.cc/tags/claude/"/>
     
-    <category term="plugin" scheme="https://voidvec.github.io/tags/plugin/"/>
+    <category term="plugin" scheme="https://blog.c0ding.cc/tags/plugin/"/>
     
   </entry>
   
   <entry>
     <title>安装与九种宿主接入</title>
-    <link href="https://voidvec.github.io/posts/145b80d7/"/>
-    <id>https://voidvec.github.io/posts/145b80d7/</id>
+    <link href="https://blog.c0ding.cc/posts/145b80d7/"/>
+    <id>https://blog.c0ding.cc/posts/145b80d7/</id>
     <published>2026-12-02T01:53:00.000Z</published>
     <updated>2026-12-02T01:53:00.000Z</updated>
     
@@ -117,25 +117,25 @@
     
     
     
-    <category term="AI辅助开发" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
+    <category term="AI辅助开发" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
     
-    <category term="智能体应用" scheme="https://voidvec.github.io/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
+    <category term="智能体应用" scheme="https://blog.c0ding.cc/categories/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/%E6%99%BA%E8%83%BD%E4%BD%93%E5%BA%94%E7%94%A8/"/>
     
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="cli" scheme="https://voidvec.github.io/tags/cli/"/>
+    <category term="cli" scheme="https://blog.c0ding.cc/tags/cli/"/>
     
-    <category term="claude" scheme="https://voidvec.github.io/tags/claude/"/>
+    <category term="claude" scheme="https://blog.c0ding.cc/tags/claude/"/>
     
-    <category term="plugin" scheme="https://voidvec.github.io/tags/plugin/"/>
+    <category term="plugin" scheme="https://blog.c0ding.cc/tags/plugin/"/>
     
   </entry>
   
   <entry>
     <title>Fulla 是什么：能力边界与阅读入口</title>
-    <link href="https://voidvec.github.io/posts/ad354434/"/>
-    <id>https://voidvec.github.io/posts/ad354434/</id>
+    <link href="https://blog.c0ding.cc/posts/ad354434/"/>
+    <id>https://blog.c0ding.cc/posts/ad354434/</id>
     <published>2026-12-02T00:00:00.000Z</published>
     <updated>2026-12-02T00:00:00.000Z</updated>
     
@@ -146,23 +146,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="oauth2" scheme="https://voidvec.github.io/tags/oauth2/"/>
+    <category term="oauth2" scheme="https://blog.c0ding.cc/tags/oauth2/"/>
     
-    <category term="fulla" scheme="https://voidvec.github.io/tags/fulla/"/>
+    <category term="fulla" scheme="https://blog.c0ding.cc/tags/fulla/"/>
     
   </entry>
   
   <entry>
     <title>drogon_ctl：自动化代码生成</title>
-    <link href="https://voidvec.github.io/posts/e9de7abd/"/>
-    <id>https://voidvec.github.io/posts/e9de7abd/</id>
+    <link href="https://blog.c0ding.cc/posts/e9de7abd/"/>
+    <id>https://blog.c0ding.cc/posts/e9de7abd/</id>
     <published>2026-12-01T04:00:00.000Z</published>
     <updated>2026-12-01T04:00:00.000Z</updated>
     
@@ -173,21 +173,21 @@
     
     
     
-    <category term="开发工具" scheme="https://voidvec.github.io/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
+    <category term="开发工具" scheme="https://blog.c0ding.cc/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
     
-    <category term="构建系统" scheme="https://voidvec.github.io/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/%E6%9E%84%E5%BB%BA%E7%B3%BB%E7%BB%9F/"/>
+    <category term="构建系统" scheme="https://blog.c0ding.cc/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/%E6%9E%84%E5%BB%BA%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
   </entry>
   
   <entry>
     <title>Drogon 内置测试框架实战</title>
-    <link href="https://voidvec.github.io/posts/f78f7a62/"/>
-    <id>https://voidvec.github.io/posts/f78f7a62/</id>
+    <link href="https://blog.c0ding.cc/posts/f78f7a62/"/>
+    <id>https://blog.c0ding.cc/posts/f78f7a62/</id>
     <published>2026-12-01T01:00:00.000Z</published>
     <updated>2026-12-01T01:00:00.000Z</updated>
     
@@ -198,23 +198,23 @@
     
     
     
-    <category term="开发工具" scheme="https://voidvec.github.io/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
+    <category term="开发工具" scheme="https://blog.c0ding.cc/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
     
-    <category term="构建系统" scheme="https://voidvec.github.io/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/%E6%9E%84%E5%BB%BA%E7%B3%BB%E7%BB%9F/"/>
+    <category term="构建系统" scheme="https://blog.c0ding.cc/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/%E6%9E%84%E5%BB%BA%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="testing" scheme="https://voidvec.github.io/tags/testing/"/>
+    <category term="testing" scheme="https://blog.c0ding.cc/tags/testing/"/>
     
   </entry>
   
   <entry>
     <title>Coroutine：C++20协程底层实现</title>
-    <link href="https://voidvec.github.io/posts/f28df799/"/>
-    <id>https://voidvec.github.io/posts/f28df799/</id>
+    <link href="https://blog.c0ding.cc/posts/f28df799/"/>
+    <id>https://blog.c0ding.cc/posts/f28df799/</id>
     <published>2026-11-30T10:00:00.000Z</published>
     <updated>2026-11-30T10:00:00.000Z</updated>
     
@@ -225,23 +225,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>ORM：泛型模板与SQL生成原理</title>
-    <link href="https://voidvec.github.io/posts/644069ba/"/>
-    <id>https://voidvec.github.io/posts/644069ba/</id>
+    <link href="https://blog.c0ding.cc/posts/644069ba/"/>
+    <id>https://blog.c0ding.cc/posts/644069ba/</id>
     <published>2026-11-30T07:00:00.000Z</published>
     <updated>2026-11-30T07:00:00.000Z</updated>
     
@@ -252,23 +252,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>DrObject 反射机制详解</title>
-    <link href="https://voidvec.github.io/posts/869b4566/"/>
-    <id>https://voidvec.github.io/posts/869b4566/</id>
+    <link href="https://blog.c0ding.cc/posts/869b4566/"/>
+    <id>https://blog.c0ding.cc/posts/869b4566/</id>
     <published>2026-11-30T04:00:00.000Z</published>
     <updated>2026-11-30T04:00:00.000Z</updated>
     
@@ -279,23 +279,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>AOP：中间件责任链实现机制</title>
-    <link href="https://voidvec.github.io/posts/c0b8d8d5/"/>
-    <id>https://voidvec.github.io/posts/c0b8d8d5/</id>
+    <link href="https://blog.c0ding.cc/posts/c0b8d8d5/"/>
+    <id>https://blog.c0ding.cc/posts/c0b8d8d5/</id>
     <published>2026-11-30T01:00:00.000Z</published>
     <updated>2026-11-30T01:00:00.000Z</updated>
     
@@ -306,23 +306,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>Router：路由算法与正则匹配</title>
-    <link href="https://voidvec.github.io/posts/97555113/"/>
-    <id>https://voidvec.github.io/posts/97555113/</id>
+    <link href="https://blog.c0ding.cc/posts/97555113/"/>
+    <id>https://blog.c0ding.cc/posts/97555113/</id>
     <published>2026-11-29T10:00:00.000Z</published>
     <updated>2026-11-29T10:00:00.000Z</updated>
     
@@ -333,23 +333,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>框架启动流程深度解析</title>
-    <link href="https://voidvec.github.io/posts/e0951c3f/"/>
-    <id>https://voidvec.github.io/posts/e0951c3f/</id>
+    <link href="https://blog.c0ding.cc/posts/e0951c3f/"/>
+    <id>https://blog.c0ding.cc/posts/e0951c3f/</id>
     <published>2026-11-29T07:00:00.000Z</published>
     <updated>2026-11-29T07:00:00.000Z</updated>
     
@@ -360,23 +360,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>TcpConnection：连接管理与Buffer设计</title>
-    <link href="https://voidvec.github.io/posts/5797b480/"/>
-    <id>https://voidvec.github.io/posts/5797b480/</id>
+    <link href="https://blog.c0ding.cc/posts/5797b480/"/>
+    <id>https://blog.c0ding.cc/posts/5797b480/</id>
     <published>2026-11-29T04:00:00.000Z</published>
     <updated>2026-11-29T04:00:00.000Z</updated>
     
@@ -387,23 +387,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>EventLoop：Reactor模型与事件分发</title>
-    <link href="https://voidvec.github.io/posts/ec4b6bde/"/>
-    <id>https://voidvec.github.io/posts/ec4b6bde/</id>
+    <link href="https://blog.c0ding.cc/posts/ec4b6bde/"/>
+    <id>https://blog.c0ding.cc/posts/ec4b6bde/</id>
     <published>2026-11-29T01:00:00.000Z</published>
     <updated>2026-11-29T01:00:00.000Z</updated>
     
@@ -414,23 +414,23 @@
     
     
     
-    <category term="软件架构" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
+    <category term="软件架构" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/"/>
     
-    <category term="系统设计" scheme="https://voidvec.github.io/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
+    <category term="系统设计" scheme="https://blog.c0ding.cc/categories/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="architecture" scheme="https://voidvec.github.io/tags/architecture/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="architecture" scheme="https://blog.c0ding.cc/tags/architecture/"/>
     
   </entry>
   
   <entry>
     <title>全链路性能监控与调优</title>
-    <link href="https://voidvec.github.io/posts/acffd5f2/"/>
-    <id>https://voidvec.github.io/posts/acffd5f2/</id>
+    <link href="https://blog.c0ding.cc/posts/acffd5f2/"/>
+    <id>https://blog.c0ding.cc/posts/acffd5f2/</id>
     <published>2026-11-28T10:00:00.000Z</published>
     <updated>2026-11-28T10:00:00.000Z</updated>
     
@@ -441,23 +441,23 @@
     
     
     
-    <category term="系统级编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
+    <category term="系统级编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="网络编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
+    <category term="网络编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="network-programming" scheme="https://voidvec.github.io/tags/network-programming/"/>
+    <category term="network-programming" scheme="https://blog.c0ding.cc/tags/network-programming/"/>
     
   </entry>
   
   <entry>
     <title>网络安全架构与防护</title>
-    <link href="https://voidvec.github.io/posts/83806e2f/"/>
-    <id>https://voidvec.github.io/posts/83806e2f/</id>
+    <link href="https://blog.c0ding.cc/posts/83806e2f/"/>
+    <id>https://blog.c0ding.cc/posts/83806e2f/</id>
     <published>2026-11-28T07:00:00.000Z</published>
     <updated>2026-11-28T07:00:00.000Z</updated>
     
@@ -468,23 +468,23 @@
     
     
     
-    <category term="系统级编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
+    <category term="系统级编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="网络编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
+    <category term="网络编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="network-programming" scheme="https://voidvec.github.io/tags/network-programming/"/>
+    <category term="network-programming" scheme="https://blog.c0ding.cc/tags/network-programming/"/>
     
   </entry>
   
   <entry>
     <title>HTTP/2：新一代网络协议支持</title>
-    <link href="https://voidvec.github.io/posts/a294d863/"/>
-    <id>https://voidvec.github.io/posts/a294d863/</id>
+    <link href="https://blog.c0ding.cc/posts/a294d863/"/>
+    <id>https://blog.c0ding.cc/posts/a294d863/</id>
     <published>2026-11-28T04:00:00.000Z</published>
     <updated>2026-11-28T04:00:00.000Z</updated>
     
@@ -495,23 +495,23 @@
     
     
     
-    <category term="系统级编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
+    <category term="系统级编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="网络编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
+    <category term="网络编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="network-programming" scheme="https://voidvec.github.io/tags/network-programming/"/>
+    <category term="network-programming" scheme="https://blog.c0ding.cc/tags/network-programming/"/>
     
   </entry>
   
   <entry>
     <title>AsyncStream：异步流处理模型</title>
-    <link href="https://voidvec.github.io/posts/4918cee0/"/>
-    <id>https://voidvec.github.io/posts/4918cee0/</id>
+    <link href="https://blog.c0ding.cc/posts/4918cee0/"/>
+    <id>https://blog.c0ding.cc/posts/4918cee0/</id>
     <published>2026-11-28T01:00:00.000Z</published>
     <updated>2026-11-28T01:00:00.000Z</updated>
     
@@ -522,23 +522,23 @@
     
     
     
-    <category term="系统级编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
+    <category term="系统级编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="网络编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
+    <category term="网络编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="network-programming" scheme="https://voidvec.github.io/tags/network-programming/"/>
+    <category term="network-programming" scheme="https://blog.c0ding.cc/tags/network-programming/"/>
     
   </entry>
   
   <entry>
     <title>Coroutine实战：同步化异步编程</title>
-    <link href="https://voidvec.github.io/posts/a8d4aa4b/"/>
-    <id>https://voidvec.github.io/posts/a8d4aa4b/</id>
+    <link href="https://blog.c0ding.cc/posts/a8d4aa4b/"/>
+    <id>https://blog.c0ding.cc/posts/a8d4aa4b/</id>
     <published>2026-11-27T10:00:00.000Z</published>
     <updated>2026-11-27T10:00:00.000Z</updated>
     
@@ -549,16 +549,16 @@
     
     
     
-    <category term="系统级编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
+    <category term="系统级编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/"/>
     
-    <category term="网络编程" scheme="https://voidvec.github.io/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
+    <category term="网络编程" scheme="https://blog.c0ding.cc/categories/%E7%B3%BB%E7%BB%9F%E7%BA%A7%E7%BC%96%E7%A8%8B/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/"/>
     
     
-    <category term="cpp" scheme="https://voidvec.github.io/tags/cpp/"/>
+    <category term="cpp" scheme="https://blog.c0ding.cc/tags/cpp/"/>
     
-    <category term="drogon" scheme="https://voidvec.github.io/tags/drogon/"/>
+    <category term="drogon" scheme="https://blog.c0ding.cc/tags/drogon/"/>
     
-    <category term="network-programming" scheme="https://voidvec.github.io/tags/network-programming/"/>
+    <category term="network-programming" scheme="https://blog.c0ding.cc/tags/network-programming/"/>
     
   </entry>
   

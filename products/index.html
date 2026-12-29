@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>电子书与产品 | CodeVerse | 技术宇宙</title><meta name="author" content="luca"><meta name="copyright" content="luca"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="现代 C++20 &#x2F; Drogon 实战与内核源码系列双书（489 页）、开源 OAuth2&#x2F;OIDC 服务 Fulla、drogon-skills 与一人技术出版工具链总览。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="电子书与产品">
+<meta property="og:url" content="https://blog.c0ding.cc/products/">
+<meta property="og:site_name" content="CodeVerse | 技术宇宙">
+<meta property="og:description" content="现代 C++20 &#x2F; Drogon 实战与内核源码系列双书（489 页）、开源 OAuth2&#x2F;OIDC 服务 Fulla、drogon-skills 与一人技术出版工具链总览。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://blog.c0ding.cc/img/butterfly-icon.png">
+<meta property="article:published_time" content="2026-12-28T02:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-28T15:49:26.030Z">
+<meta property="article:author" content="luca">
+<meta property="article:tag" content="C++20, Drogon, Trantor, AI Agent, Skills, MCP, 高性能后端, 网络内核, CodeVerse">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://blog.c0ding.cc/img/butterfly-icon.png"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.ico"><link rel="canonical" href="https://blog.c0ding.cc/products/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/butterfly-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon.ico"/><link rel="icon" type="image/png" sizes="16x16" href="/img/favicon.ico"/><link rel="stylesheet" href="/css/index.css?v=5.5.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '电子书与产品',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><script>(function(){function read(k){try{var v=JSON.parse(localStorage.getItem(k));return v&&(v.value||v)}catch(e){return localStorage.getItem(k)}}var t=read('codeverse-theme')||read('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);window.__cvTheme=t||null})();</script><link rel='stylesheet' href='/css/codeverse.css'><link rel='stylesheet' href='/css/project.css'><meta name="generator" content="Hexo 8.1.1"><link rel="alternate" href="/atom.xml" title="CodeVerse | 技术宇宙" type="application/atom+xml">
+</head><body><div class="bg-animation" id="web_bg" style="background: [object Object];"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/butterfly-icon.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">253</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">86</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">41</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fa fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/products/"><i class="fa-fw fa fa-book-open"></i><span> 电子书与产品</span></a></div><div class="menus_item"><a class="site-page" href="/tracks/"><i class="fa-fw fa fa-compass"></i><span> 专题</span></a></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fa fa-code-branch"></i><span> 项目</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fa fa-user-circle"></i><span> 关于</span></a></div></div></div></div><div class="page type-products" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">CodeVerse | 技术宇宙</span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fa fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/products/"><i class="fa-fw fa fa-book-open"></i><span> 电子书与产品</span></a></div><div class="menus_item"><a class="site-page" href="/tracks/"><i class="fa-fw fa fa-compass"></i><span> 专题</span></a></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fa fa-code-branch"></i><span> 项目</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fa fa-user-circle"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">电子书与产品</h1></div></header><main class="layout hide-aside" id="content-inner"><div id="page"><div class="hub-page"><header class="hub-page__head"><p class="hub-page__eyebrow">PRODUCTS &amp; BOOKS</p><h1 class="hub-page__title">电子书、开源项目与工程工具链</h1><p class="hub-page__sub">用确定性工程思维，打磨可复现的现代 C++20 实战手册、开源基础设施与 AI 工作流。所有 C++ 电子书均提供直达详情与免费试读。</p><div class="hub-page__actions"><a class="hub-btn hub-btn--primary" href="/cpp-backend-books/"><i class="fas fa-book-open"></i> 进入双书深度介绍页</a><a class="hub-btn hub-btn--ghost" href="/tracks/"><i class="fas fa-compass"></i> 浏览核心技术专题</a></div></header><section class="hub-sec"><div class="hub-sec__head"><h2 class="hub-sec__title"><i class="fas fa-book"></i> 已出版系列手册（在售 · 489 页实测）</h2><span class="hub-sec__meta">公众号「王小c」回复「试读」或「老客优惠」</span></div><div class="hub-book-grid"><article class="hub-card hub-card--book"><div class="hub-card__top"><span class="hub-badge hub-badge--live">在售</span><span class="hub-card__vol">第一册</span></div><h3 class="hub-card__title">《现代 C++ 后端实战手册》</h3><p class="hub-card__sub">以 TaskPulse 项目为主线的现代 C++20 / Drogon 工程实战与避坑指南</p><p class="hub-card__meta"><i class="fas fa-code-branch"></i> Drogon v1.9.14 · C++20 · 13 章 · 283 页精排 PDF + 离线 Markdown 包</p><ul class="hub-card__list"><li>PostgreSQL 异步事务、CoroMapper 与 TransactionGuard</li><li>C++20 协程生命周期、EventLoop 线程亲和与写背压调优</li><li>配套 AI 编码防坑护栏与实机可编译工程基线</li></ul><div class="hub-card__actions"><a class="hub-btn hub-btn--primary" href="https://mbd.pub/o/bread/YZaXk5lwZg==" target="_blank" rel="noopener"><i class="fas fa-shopping-bag"></i> 面包多获取</a><a class="hub-btn hub-btn--ghost" href="https://mbd.pub/o/bread/YZaXk5ppZw==" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> 免费试读（34 页）</a><a class="hub-btn hub-btn--link" href="/cpp-backend-books/">详情与目录 →</a></div></article><article class="hub-card hub-card--book"><div class="hub-card__top"><span class="hub-badge hub-badge--live">在售</span><span class="hub-card__vol">第二册</span></div><h3 class="hub-card__title">《Trantor &amp; Drogon 高性能 C++ 网络内核源码剖析》</h3><p class="hub-card__sub">4 卷深度源码拆解，吃透多 Reactor 事件循环与无栈协程调度引擎</p><p class="hub-card__meta"><i class="fas fa-code-branch"></i> Trantor v1.5.29 / Drogon v1.9.14 · 17 章 · 206 页精排 PDF + 离线 Markdown 包</p><ul class="hub-card__list"><li>单线程 EventLoop、多 Reactor 架构与零拷贝缓冲机制</li><li>C++20 无栈协程调度引擎与协程互斥锁源码级剖析</li><li>异步数据库事务状态机与双向流背压控制</li></ul><div class="hub-card__actions"><a class="hub-btn hub-btn--primary" href="https://mbd.pub/o/bread/YZaZlpZqaw==" target="_blank" rel="noopener"><i class="fas fa-shopping-bag"></i> 面包多获取</a><a class="hub-btn hub-btn--ghost" href="/cpp-backend-books/#第二册：《Trantor-Drogon-高性能-C-网络内核源码剖析》"><i class="fas fa-file-pdf"></i> 公众号回复「内核试读」领 32 页试读</a><a class="hub-btn hub-btn--link" href="/cpp-backend-books/">详情与目录 →</a></div></article></div></section><section class="hub-sec"><div class="hub-sec__head"><h2 class="hub-sec__title"><i class="fab fa-github"></i> 开源项目与工具链</h2><a class="hub-sec__more" href="/projects/">全部项目文档 →</a></div><div class="hub-oss-grid"><article class="hub-card hub-card--oss"><div class="hub-card__top"><span class="hub-badge hub-badge--active">开源活跃</span><span class="hub-card__track">cpp-backend</span></div><h3 class="hub-card__title">Fulla</h3><p class="hub-card__sub">现代 C++ / Drogon 自托管 OAuth2.0 &amp; OIDC 授权服务器</p><div class="hub-card__actions"><a class="hub-btn hub-btn--ghost" href="/projects/fulla/">站内文档</a><a class="hub-btn hub-btn--link" href="https://github.com/voidvec/fulla" target="_blank" rel="noopener">GitHub →</a></div></article><article class="hub-card hub-card--oss"><div class="hub-card__top"><span class="hub-badge hub-badge--active">开源活跃</span><span class="hub-card__track">ai-agent</span></div><h3 class="hub-card__title">drogon-skills</h3><p class="hub-card__sub">22 个 Drogon AI 编程技能包 + 确定性防幻觉护栏（支持 9 种宿主）</p><div class="hub-card__actions"><a class="hub-btn hub-btn--ghost" href="/projects/drogon-skills/">站内文档</a><a class="hub-btn hub-btn--link" href="https://github.com/voidvec/drogon-skills" target="_blank" rel="noopener">GitHub →</a></div></article><article class="hub-card hub-card--oss"><div class="hub-card__top"><span class="hub-badge hub-badge--active">开源活跃</span><span class="hub-card__track">ai-agent</span></div><h3 class="hub-card__title">llmwiki-suite</h3><p class="hub-card__sub">零编辑器依赖的个人知识库构建套件（Ingest / Query / Lint）</p><div class="hub-card__actions"><a class="hub-btn hub-btn--ghost" href="/projects/llmwiki/">站内文档</a><a class="hub-btn hub-btn--link" href="https://github.com/voidvec/llmwiki-suite" target="_blank" rel="noopener">GitHub →</a></div></article><article class="hub-card hub-card--oss"><div class="hub-card__top"><span class="hub-badge hub-badge--building">公开构建中</span><span class="hub-card__track">solo-publishing</span></div><h3 class="hub-card__title">一人技术出版工厂（Build in Public）</h3><p class="hub-card__sub">Markdown→PDF 工业排版、Code-as-Video 编程视频与多平台合规分发流水线</p><div class="hub-card__actions"><a class="hub-btn hub-btn--ghost" href="/tracks/solo-publishing/">站内文档</a><a class="hub-btn hub-btn--link" href="https://github.com/voidvec/auto-publish" target="_blank" rel="noopener">GitHub →</a></div></article></div></section></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By luca</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.3"></script><script src="/js/main.js?v=5.5.3"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"><script>(() => {
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      const config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+      }
+
+      // mermaid v9 and v10 compatibility
+      typeof renderFn === 'string' ? renderMermaid(renderFn) : renderFn.then(({ svg }) => renderMermaid(svg))
+    })
+  }
+
+  const codeToMermaid = () => {
+    const codeMermaidEle = document.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    if (false) codeToMermaid()
+    const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('/js/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script></div><script src='/js/project.js'></script><script src='/js/codeverse-theme.js'></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["meta[property=\"og:image\"]","meta[property=\"og:title\"]","meta[property=\"og:url\"]","meta[property=\"og:description\"]","link[rel=\"canonical\"]","head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.3"></script></div></div></body></html>
